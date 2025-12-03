@@ -1,0 +1,57 @@
+{
+  "nodes": 201,
+  "edges": 278,
+  "density": 0.013830845771144278,
+  "avg_degree": 2.7661691542288556,
+  "node_types": {
+    "Incident": 100,
+    "Entity": 101
+  },
+  "categories": {
+    "Vulnerability": 98,
+    "Social Engineering": 1,
+    "Insider Threat": 1
+  },
+  "top_central_nodes": [
+    {
+      "node": "XSS",
+      "centrality": 0.17
+    },
+    {
+      "node": "Store",
+      "centrality": 0.085
+    },
+    {
+      "node": "SQL",
+      "centrality": 0.085
+    },
+    {
+      "node": "D",
+      "centrality": 0.08
+    },
+    {
+      "node": "Re",
+      "centrality": 0.065
+    },
+    {
+      "node": "H",
+      "centrality": 0.06
+    },
+    {
+      "node": "JavaScript",
+      "centrality": 0.04
+    },
+    {
+      "node": "incident_1",
+      "centrality": 0.035
+    },
+    {
+      "node": "##SS",
+      "centrality": 0.035
+    },
+    {
+      "node": "incident_11",
+      "centrality": 0.035
+    }
+  ]
+}

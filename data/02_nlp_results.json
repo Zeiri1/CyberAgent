@@ -1,0 +1,21 @@
+{
+  "classification": {
+    "sample_size": 100,
+    "distribution": {
+      "Vulnerability": 98,
+      "Social Engineering": 1,
+      "Insider Threat": 1
+    },
+    "avg_confidence": 0.5706330226361751,
+    "avg_time": 8.719230930805207
+  },
+  "ner": {
+    "sample_size": 50,
+    "total_entities": 167,
+    "entity_types": {
+      "MISC": 161,
+      "ORG": 6
+    },
+    "avg_time": 0.43930410385131835
+  }
+}

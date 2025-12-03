@@ -1,0 +1,17 @@
+transformers
+torch
+networkx
+langchain
+langchain-community
+sentence-transformers
+streamlit
+datasets
+spacy
+pandas
+numpy
+matplotlib
+plotly
+scikit-learn
+faiss-cpu
+flask
+langchain-ollama

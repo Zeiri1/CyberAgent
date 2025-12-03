@@ -1,0 +1,19 @@
+{
+  "total_entries": 2411,
+  "avg_question_length": 162.21277478224803,
+  "avg_answer_length": 3031.424720033181,
+  "avg_question_words": 22.82662795520531,
+  "avg_answer_words": 440.3488179178764,
+  "top_keywords": {
+    "attack": 610,
+    "exploit": 526,
+    "security": 194,
+    "vulnerability": 136,
+    "malware": 126,
+    "xss": 82,
+    "threat": 78,
+    "csrf": 38,
+    "ransomware": 29,
+    "ddos": 21
+  }
+}

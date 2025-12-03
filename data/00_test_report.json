@@ -1,0 +1,37 @@
+{
+  "date": "2025-11-24T22:51:41.993994",
+  "total_tests": 4,
+  "successful": 0,
+  "failed": 4,
+  "total_time": 30.076947927474976,
+  "results": [
+    {
+      "notebook": "01_dataset_exploration.py",
+      "description": "Exploration du Dataset",
+      "status": "FAILED",
+      "time": 3.9051077365875244,
+      "error": "user\\.gemini\\antigravity\\scratch\\cyber_graph_rag\\notebooks\\01_dataset_exploration.py\", line 19, in <module>\n    print(\"\\U0001f4ca EXPLORATION DU DATASET CYBERSECURITY\")\n  File \"C:\\Users\\user\\anaconda3\\Lib\\encodings\\cp1252.py\", line 19, in encode\n    return codecs.charmap_encode(input,self.errors,encoding_table)[0]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nUnicodeEncodeError: 'charmap' codec can't encode character '\\U0001f4ca' in position 0: character maps to <undefined>\n"
+    },
+    {
+      "notebook": "02_nlp_testing.py",
+      "description": "Test NER & Classification",
+      "status": "FAILED",
+      "time": 0.06869387626647949,
+      "error": "  File \"C:\\Users\\user\\.gemini\\antigravity\\scratch\\cyber_graph_rag\\notebooks\\02_nlp_testing.py\", line 182\n    print(f\"   Entités: {', '.join([f\\\"{e['word']} ({e['entity_group']})\\\" for e in entities])}\")\n                                      ^\nSyntaxError: unexpected character after line continuation character\n"
+    },
+    {
+      "notebook": "03_graph_analysis.py",
+      "description": "Analyse du Knowledge Graph",
+      "status": "FAILED",
+      "time": 3.1865079402923584,
+      "error": ":\n  File \"C:\\Users\\user\\.gemini\\antigravity\\scratch\\cyber_graph_rag\\notebooks\\03_graph_analysis.py\", line 23, in <module>\n    print(\"\\U0001f578\\ufe0f ANALYSE DU KNOWLEDGE GRAPH\")\n  File \"C:\\Users\\user\\anaconda3\\Lib\\encodings\\cp1252.py\", line 19, in encode\n    return codecs.charmap_encode(input,self.errors,encoding_table)[0]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nUnicodeEncodeError: 'charmap' codec can't encode characters in position 0-1: character maps to <undefined>\n"
+    },
+    {
+      "notebook": "04_rag_testing.py",
+      "description": "Test du Système RAG",
+      "status": "FAILED",
+      "time": 22.916638374328613,
+      "error": "e \"C:\\Users\\user\\.gemini\\antigravity\\scratch\\cyber_graph_rag\\notebooks\\04_rag_testing.py\", line 20, in <module>\n    print(\"\\U0001f9e0 TEST DU SYSTÈME RAG (END-TO-END)\")\n  File \"C:\\Users\\user\\anaconda3\\Lib\\encodings\\cp1252.py\", line 19, in encode\n    return codecs.charmap_encode(input,self.errors,encoding_table)[0]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nUnicodeEncodeError: 'charmap' codec can't encode character '\\U0001f9e0' in position 0: character maps to <undefined>\n"
+    }
+  ]
+}
